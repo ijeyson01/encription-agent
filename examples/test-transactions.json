@@ -1,0 +1,26 @@
+[
+  {
+    "transactionId": "TXN001",
+    "usuario": "juan@example.com",
+    "monto": 1500.5,
+    "moneda": "USD",
+    "operacion": "transferencia",
+    "fecha": "2026-03-28T12:32:06.247Z"
+  },
+  {
+    "transactionId": "TXN002",
+    "usuario": "maria@example.com",
+    "monto": 2000,
+    "moneda": "USD",
+    "operacion": "transferencia",
+    "fecha": "2026-03-28T12:32:06.247Z"
+  },
+  {
+    "transactionId": "TXN003",
+    "usuario": "carlos@example.com",
+    "monto": 750.25,
+    "moneda": "USD",
+    "operacion": "consulta",
+    "fecha": "2026-03-28T12:32:06.248Z"
+  }
+]

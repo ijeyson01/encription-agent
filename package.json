@@ -1,0 +1,33 @@
+{
+  "name": "rsa-encryption-app",
+  "version": "1.0.0",
+  "description": "Aplicativo Node.js con TypeScript para encriptar/desencriptar con RSA-OAEP",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "generate-keys": "ts-node scripts/generateKeys.ts",
+    "example:encrypt": "ts-node examples/exampleEncrypt.ts",
+    "example:decrypt": "ts-node examples/exampleDecrypt.ts",
+    "example:file": "ts-node examples/exampleFileEncryption.ts",
+    "jmeter-encrypt": "ts-node scripts/jmeterEncrypt.ts",
+    "jmeter:sample": "npm run jmeter-encrypt -- examples/sample-data.json examples/encrypted-sample.ndjson",
+    "jmeter:sample:csv": "npm run jmeter-encrypt -- --csv examples/sample-data.json examples/encrypted-sample.csv",
+    "validate-encrypted": "ts-node scripts/validateEncrypted.ts",
+    "decrypt-encrypted": "ts-node scripts/validateEncrypted.ts decrypt",
+    "jmeter:server": "ts-node examples/server-jmeter.ts"
+  },
+  "keywords": [
+    "rsa",
+    "encryption",
+    "typescript",
+    "node.js"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}

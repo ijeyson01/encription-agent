@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "tipo": "transferencia",
+    "usuario": "juan@example.com",
+    "monto": 1500.50,
+    "moneda": "USD",
+    "destino": "maria@example.com",
+    "concepto": "Pago de servicios"
+  },
+  {
+    "id": 2,
+    "tipo": "transferencia",
+    "usuario": "carlos@example.com",
+    "monto": 2000.00,
+    "moneda": "USD",
+    "destino": "pedro@example.com",
+    "concepto": "Reembolso"
+  },
+  {
+    "id": 3,
+    "tipo": "consulta",
+    "usuario": "ana@example.com",
+    "cuenta": "123456789",
+    "solicitud": "saldo",
+    "tipoConsulta": "balance"
+  },
+  {
+    "id": 4,
+    "tipo": "transferencia",
+    "usuario": "luis@example.com",
+    "monto": 750.25,
+    "moneda": "USD",
+    "destino": "jorge@example.com",
+    "concepto": "Pago de factura"
+  },
+  {
+    "id": 5,
+    "tipo": "cambio_contraseña",
+    "usuario": "sandra@example.com",
+    "nuevaContraseña": "hash_bcrypt_aqui_12345",
+    "tokenSeguridad": "token_2fa_xyz789"
+  },
+  {
+    "id": 6,
+    "tipo": "transferencia",
+    "usuario": "rafael@example.com",
+    "monto": 3500.00,
+    "moneda": "USD",
+    "destino": "gabriela@example.com",
+    "concepto": "Inversión"
+  },
+  {
+    "id": 7,
+    "tipo": "consulta",
+    "usuario": "diego@example.com",
+    "cuenta": "987654321",
+    "solicitud": "historial",
+    "tipoConsulta": "ultimas_transacciones"
+  },
+  {
+    "id": 8,
+    "tipo": "transferencia",
+    "usuario": "monica@example.com",
+    "monto": 500.00,
+    "moneda": "USD",
+    "destino": "ricky@example.com",
+    "concepto": "Regalo"
+  },
+  {
+    "id": 9,
+    "tipo": "cambio_contraseña",
+    "usuario": "fernando@example.com",
+    "nuevaContraseña": "hash_bcrypt_aqui_67890",
+    "tokenSeguridad": "token_2fa_abc123"
+  },
+  {
+    "id": 10,
+    "tipo": "transferencia",
+    "usuario": "patricia@example.com",
+    "monto": 1200.75,
+    "moneda": "USD",
+    "destino": "manuel@example.com",
+    "concepto": "Pago de deuda"
+  }
+]
